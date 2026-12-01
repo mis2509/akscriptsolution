@@ -1,0 +1,6 @@
+{
+  "name": "AK Script Solution",
+  "description": "Custom business software, dashboards, inventory systems, Apps Script automation, and website development with 6 months support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
